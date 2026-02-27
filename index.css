@@ -1,0 +1,27 @@
+.one{
+    padding: 50px;
+    background-color: blueviolet;
+    color: coral;
+}
+.two{
+padding: 20px 40px;
+background-color: brown;
+color: chartreuse;
+
+}
+.four{
+padding: 10px 20px 30px 40px;
+color: fuchsia;
+background-color: lawngreen;
+
+}
+.individual{
+padding-left: 20px;
+padding-bottom: 50px;
+padding-right: 40px;
+padding-top: 40px;
+background-color: darkgreen;
+}
+
+
+
